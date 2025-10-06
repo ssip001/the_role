@@ -155,20 +155,6 @@ You have to know about them before using of TheRole:
 
 </div>
 
-<hr>
-
-### We need your feedback!
-
-If you have to say something about TheRole, or if you need help, there are few ways to contact us:
-
-0. SKYPE:    **ilya.killich**
-0. Email:    zykin-ilya@ya.ru
-0. TWITTER:  [@iam_teacher](https://twitter.com/iam_teacher)
-0. Hash tag: [#the_role](https://twitter.com/hashtag/the_role)
-0. Google group: [about the_role](https://groups.google.com/forum/#!forum/the_role)
-
-<hr>
-
 #### Test matrix
 
 * **RAILS:** 3.2.21, 4.0, 4.1, 4.2
@@ -188,7 +174,7 @@ totally: 48 environments
 ### MIT License
 
 [MIT License](https://github.com/TheRole/docs/blob/master/LICENSE.md)
-Copyright (c) 2012-2015 [Ilya N.Zykin](https://github.com/the-teacher)
+Copyright (c) 2012-2015 [Nazar](https://github.com/the-teacher)
 
 #### Maintainers
 
